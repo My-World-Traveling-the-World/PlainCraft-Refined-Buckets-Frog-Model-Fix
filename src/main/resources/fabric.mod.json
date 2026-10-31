@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "plaincraft_refined_buckets_frog_model_fix",
+  "version": "0.1.0-local",
+  "name": "PlainCraft Refined Buckets Frog Model Fix",
+  "description": "Always-enabled resource-pack override for Refined Buckets frog bucket models on Minecraft 1.21.1.",
+  "authors": [
+    "CAIMEO"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "local.plaincraft.refinedbucketsfrogfix.PlainCraftRefinedBucketsFrogModelFix"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
