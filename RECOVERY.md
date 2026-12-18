@@ -8,7 +8,7 @@
 | 项 | 值 |
 | --- | --- |
 | 部署 jar | `[资源包修复]plaincraft-refined-buckets-frog-model-fix-0.1.0-local.jar` |
-| 完整路径 | `D:\minecraft\Plain Craft Launcher 2\.minecraft\versions\【云游四海】WAYFARING\mods\[资源包修复]plaincraft-refined-buckets-frog-model-fix-0.1.0-local.jar` |
+| 完整路径 | 整合包客户端 `mods/[资源包修复]plaincraft-refined-buckets-frog-model-fix-0.1.0-local.jar` |
 | 字节数 | 8922 |
 | SHA-256 | `cae50e0775e6d362bec85e87a9a44e370f8e450cec54472f60f29df0d2ca354e` |
 | mod id | 见 `src/main/resources/fabric.mod.json` |
