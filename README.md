@@ -9,6 +9,8 @@
 ![Environment Client](https://img.shields.io/badge/Environment-Client-5B9BD5?style=flat-square)
 ![Java 21+](https://img.shields.io/badge/Java-21%2B-ED8B00?style=flat-square)
 ![License MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
+[![GitHub Stars](https://img.shields.io/github/stars/My-World-Traveling-the-World/PlainCraft-Refined-Buckets-Frog-Model-Fix?style=flat-square)](https://github.com/My-World-Traveling-the-World/PlainCraft-Refined-Buckets-Frog-Model-Fix/stargazers)
+[![GitHub Issues](https://img.shields.io/github/issues/My-World-Traveling-the-World/PlainCraft-Refined-Buckets-Frog-Model-Fix?style=flat-square)](https://github.com/My-World-Traveling-the-World/PlainCraft-Refined-Buckets-Frog-Model-Fix/issues)
 
 </div>
 
@@ -59,3 +61,12 @@
 ## 整合包当前状态
 
 - 作为整合包客户端常驻模型修复补丁启用，强制开启内置资源包覆写三种青蛙桶物品模型。
+---
+
+## 🧩 云游四海生态
+
+本项目属于 **[云游四海（PlainCraft）](https://github.com/My-World-Traveling-the-World)** Minecraft 1.21.1 Fabric 开源模组生态：
+
+- 🌏 **[云游四海组织主页](https://github.com/My-World-Traveling-the-World)** — 全生态 44 个公开模组/组件索引与世界生成架构总览
+- 🔌 **[PlainCraft-Worldgen-API](https://github.com/My-World-Traveling-the-World/PlainCraft-Worldgen-API)** — 公共世界生成与负载协同前置契约（`roadweaver_api`）
+- 🌊 **[Streams-Reflowing](https://github.com/My-World-Traveling-the-World/Streams-Reflowing)** → 🏯 **[PlainCraft-Great-Wall](https://github.com/My-World-Traveling-the-World/PlainCraft-Great-Wall)** → 🛤️ **[Roadweaver-Remastered](https://github.com/My-World-Traveling-the-World/Roadweaver-Remastered)** — 主世界严格串行生成核心三部曲
